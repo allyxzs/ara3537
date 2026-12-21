@@ -1,0 +1,33 @@
+{
+ "n": 3537,
+ "name": "Night & Long Exposure Storage Estimator",
+ "function": "estimates cards and backups for night frames: gigabytes, per-card load and archive total",
+ "palette": "#818cf8",
+ "layout": "pilltop",
+ "port": 35370,
+ "defaults": [
+  40.0,
+  40.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  1.6,
+  0.8,
+  1600.0,
+  4.8
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M84 14 A48 48 0 1 0 84 106 A38 38 0 1 1 84 14Z\" fill=\"#818cf8\"/><circle cx=\"94\" cy=\"34\" r=\"5\" fill=\"#818cf8\"/></svg>"
+}
